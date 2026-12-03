@@ -1,8 +1,8 @@
 {
-  "app_version_code": 12,
-  "app_version_name": "1.11",
-  "app_apk_url": "https://github.com/q514168795/evobike-privacy-policy/releases/download/v1.11/EVObike_Inventory_Release.apk",
-  "app_update_notes": "1. 巡查考核接入残车红线自动扣分（4~8台扣一半，超8台0分），换新门店自动清草稿\n2. 修复外配看图弹窗改数不同步、残车模式扫码音、导出流水涂绿及老系统打开报错\n3. 优化多处折叠屏界面细节（清理重复按钮、营业时间完整显示、去切字并补全西语），包体瘦身至 74MB\n4. 全员强制更新至 v1.11，请点击立即更新完成升级",
-  "app_update_notes_es": "1. Deducción automática en inspección por unidades dañadas (4-8: 50%, >8: 0) y limpieza de borrador al cambiar sucursal\n2. Sincronización de cantidad al editar desde foto, sonido de modo dañado, color verde en Excel y mejora de exportación\n3. Mejoras de interfaz en pantalla plegable y traducciones al español; paquete reducido a 74MB\n4. Actualización obligatoria a v1.11. Toque en Actualizar ahora para continuar",
-  "min_version_code": 12
+  "app_version_code": 14,
+  "app_version_name": "1.13",
+  "app_apk_url": "https://github.com/q514168795/evobike-privacy-policy/releases/download/v1.13/EVObike_Inventory_Release.apk",
+  "app_update_notes": "1. 更新 TUXTLA 门店地址、精准谷歌地图定位坐标与负责人电话（Gerente / 5617935705）\n2. 包含跨门店巡查问题汇总台账、Excel 回导及巡查记录优化\n3. 系统全员强制更新至 v1.13 版本，请点击立即更新完成升级",
+  "app_update_notes_es": "1. Actualización de dirección, ubicación exacta y contacto de sucursal TUXTLA (Gerente / 5617935705)\n2. Incluye resumen de incidencias de inspección, exportación Excel y mejoras de flujo\n3. Actualización obligatoria a la versión v1.13. Toque en Actualizar ahora para continuar",
+  "min_version_code": 14
 }
